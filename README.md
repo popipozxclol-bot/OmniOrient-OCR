@@ -140,6 +140,18 @@ python -m src.synth.generate_dataset `
   --profile uniform --stratify-sources --archive-mode --workers 3 --seed 2026
 ```
 
+### Fine-Tuning from Released Checkpoints
+Download `omni_v4_mobile_det_train_ckpt.zip` or `omni_v4_server_det_train_ckpt.zip` from [**Releases**](https://github.com/popipozxclol-bot/OmniOrient-OCR/releases/tag/v0.1.0) (contains `ckpt/det_best.pdparams`, `ckpt/det_best.states`, PaddleOCR config YAML, `det_infer/*`, and `det.onnx`). Pass the extracted weights to PaddleOCR:
+
+```bash
+python tools/train.py -c config/PP-OCRv5_mobile_det.yml \
+  -o Global.pretrained_model=./ckpt/det_best \
+     Global.epoch_num=6 \
+     Optimizer.lr.learning_rate=0.0005
+```
+
+Or use our Kaggle notebook generator (`python kaggle/build_notebook.py --det-variant mobile`) to resume training on Kaggle `T4` GPUs and automatically export updated ONNX + `.pdparams` checkpoints.
+
 ### Run Tests
 ```powershell
 # Python test suite (37 tests)

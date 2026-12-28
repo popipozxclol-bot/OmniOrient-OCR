@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/overlay-ipc",
+    "crates/ocr-engine",
+    "crates/ocr-dxgi-hook",
+    "crates/ocr-overlay",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

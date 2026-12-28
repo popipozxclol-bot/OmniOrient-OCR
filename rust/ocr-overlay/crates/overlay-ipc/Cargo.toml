@@ -1,0 +1,6 @@
+[package]
+name = "overlay-ipc"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

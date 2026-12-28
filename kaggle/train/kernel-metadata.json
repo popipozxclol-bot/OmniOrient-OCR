@@ -1,0 +1,20 @@
+{
+  "id": "popipozxclol/ocr-omniorient-train",
+  "title": "ocr-omniorient-train",
+  "code_file": "train_ocr_omniorient.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "popipozxclol/ocr-omniorient-synth",
+    "popipozxclol/ocr-omniorient-recpack",
+    "popipozxclol/ocr-omniorient-ckpt-v2"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

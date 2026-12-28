@@ -1,0 +1,35 @@
+# Python & virtual environments
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Rust build outputs
+rust/**/target/
+**/*.rs.bk
+
+# Secrets & local configs
+*kaggle.json
+*tg_bot_config*.json
+.env
+.env.*
+
+# Large datasets, logs, downloaded fonts, third-party repos & trained checkpoints
+# (Model weights & prebuilt Windows binaries are distributed via GitHub Releases)
+data/
+models/
+scratch/
+third_party/
+kaggle/logs_*/
+kaggle/stream_*.txt
+assets/fonts/*/*.ttf
+assets/fonts/*/*.otf
+assets/fonts/*/*.ttc
+*.zip
+*.tar
+*.tar.gz
+*.dat
+*.pdparams
+*.pdopt
+*.pdiparams
+*.onnx

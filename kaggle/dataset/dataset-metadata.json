@@ -1,0 +1,9 @@
+{
+  "title": "OmniOrient OCR Synthetic Multi-Orientation Dataset",
+  "id": "popipozxclol/ocr-omniorient-synth",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ]
+}
